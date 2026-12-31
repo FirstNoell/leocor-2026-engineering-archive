@@ -4,6 +4,8 @@
 
 A personal engineering archive by Leoncio U. Coronado Jr. for the DEV New Year Challenge: Build Your 2026 Archive. This independent Python/Streamlit application tells the story of three engineering projects through curated evidence, interactive milestones and an optional Gemini-powered evidence explorer. It does not merge or operate the original systems.
 
+**[Explore the live archive](https://leocor-2026-archive.streamlit.app/) · [Public GitHub repository](https://github.com/FirstNoell/leocor-2026-engineering-archive)**
+
 ## Three projects, one engineering philosophy
 
 | Project | Documented accomplishment | Engineering lesson |
@@ -57,13 +59,23 @@ For an AI query, Gemini optionally selects and orders documented evidence IDs us
 - Local Windows archive validation: 3 projects, 15 documented records, 2 pending records, 4 milestones.
 - Local Windows regression suite: **32 passed in 1.00 seconds**.
 - Earlier live Gemini acceptance: 3/3 scenarios (documented metric, deployment scope and abstention when evidence was missing). These live calls preceded the presentation update, which was designed to preserve the AI module.
-- Desktop overview, project cards, charts, timeline and navigation to AI and LeadFlow inspected. Browser filter behavior, mobile layout and post-deployment checks remain to be confirmed.
+- Desktop navigation and browser filters validated: LeadFlow timeline returned two milestones; Pending evidence returned LF-001 and WTD-001.
+- Basic mobile layout and sidebar navigation inspected in Chrome iPhone 12 Pro emulation (390 × 844); not physical-device or comprehensive mobile testing.
+- Public GitHub publication completed; copyright notice published. Common credential-pattern scan of the initial committed archive returned no matches; sensitive local paths were excluded. This is not a comprehensive security audit.
+- Streamlit Community Cloud deployment completed; the author confirmed anonymous access in a browser without login.
+- One live cloud Gemini scenario passed: the regression-test question selected GBLR-001 in `gemini` mode (121 tests, 35.44 seconds). The three earlier local scenarios and this cloud scenario are limited acceptance checks, not a general AI accuracy benchmark.
 
-See [acceptance gates](docs/acceptance.md) and [evidence collection](docs/evidence_collection.md) for remaining checks. These results concern the archive unless explicitly attributed to a historical project.
+See [acceptance gates](docs/acceptance.md) and [evidence collection](docs/evidence_collection.md) for the recorded acceptance scope and remaining limitations. These results concern the archive unless explicitly attributed to a historical project.
 
 ## Publication and deployment
 
-The planned public demo uses Streamlit Community Cloud with `app.py` and `requirements.txt`. Use deployment secrets rather than repository files for any credentials, and avoid paid upgrades. Public repository, live demo and DEV article links will be recorded only after verification. Review publication permissions and staged contents before release. No open-source license has been selected yet; public visibility alone does not grant reuse rights.
+The archive is deployed on Streamlit Community Cloud with `app.py` and `requirements.txt`, using the free hosting configuration and deployment-only Gemini secrets. No additional development or hosting expenses were reported at acceptance. Availability and free-tier quotas remain subject to provider limits; the application-level request budget is not a durable billing control.
+
+- Live application: https://leocor-2026-archive.streamlit.app/
+- Source repository: https://github.com/FirstNoell/leocor-2026-engineering-archive
+- Competition article: submission pending at this checkpoint; no unpublished article URL is asserted.
+
+The author approved public release of this separate archive, its curated evidence and personal goals. Proprietary operational systems are not included. No open-source license was granted; see the copyright notice below.
 
 ## AI assistance
 

@@ -10,4 +10,4 @@ As of December 31, 2026, the curated archive contains 15 documented records (fiv
 
 The September LeadFlow CRM-AI integration and Azure pipeline execution are distinct decision stages. The local Actor configuration version does not establish the deployed build. No exact date is assigned to a year-only milestone. No unsupported revenue, adoption or test-count claim should be added.
 
-Review public source links and publication permissions with the author. Confirm personal reflection and 2027 goals before final submission. Do not copy production datasets, private code, client material, account analytics without approval, secrets or credentials. The archive is a separate Git repository.
+The author approved publication of the curated archive, personal reflections and 2027 goals on December 31, 2026. Additional original artifacts and public source links require review and approval before inclusion; the two pending records remain unchanged. Do not copy production datasets, private code, client material, account analytics without approval, secrets or credentials. The archive is a separate Git repository.
