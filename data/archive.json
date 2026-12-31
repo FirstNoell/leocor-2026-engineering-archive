@@ -1,0 +1,435 @@
+{
+  "projects": [
+    {
+      "id": "gblr",
+      "name": "Google Business Lead Research",
+      "description": "An evidence-driven business research pipeline, separating AI assessment from deterministic validation.",
+      "stack": [
+        "Python",
+        "Playwright",
+        "Ollama",
+        "ChromaDB",
+        "Docker",
+        "Azure"
+      ],
+      "review_status": "documented"
+    },
+    {
+      "id": "leadflow",
+      "name": "LeadFlow",
+      "description": "A modular lead generation and CRM data pipeline with a separate Gemini qualification stage, evidence matching, deterministic decisions and documented cloud execution.",
+      "stack": [
+        "Python",
+        "pandas",
+        "Google GenAI SDK",
+        "Gemini 2.5 Flash",
+        "Pydantic",
+        "PostgreSQL",
+        "Docker",
+        "Azure",
+        "Power BI"
+      ],
+      "review_status": "documented"
+    },
+    {
+      "id": "techdetector",
+      "name": "Website Technology Detector",
+      "description": "An evidence-based website technology intelligence Actor with deterministic detection, optional comparative analysis and technology-fit qualification.",
+      "stack": [
+        "Python",
+        "Apify SDK",
+        "requests",
+        "certifi",
+        "urllib3",
+        "Docker",
+        "REST API",
+        "MCP"
+      ],
+      "review_status": "documented"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "GBLR-001",
+      "project_id": "gblr",
+      "title": "Regression suite",
+      "claim": "The project README records 121 passing regression tests in 35.44 seconds.",
+      "source": "Google Business Lead Research README — Testing",
+      "source_type": "project documentation",
+      "status": "documented",
+      "tags": [
+        "tests",
+        "reliability",
+        "quality",
+        "regression",
+        "validation"
+      ],
+      "metric": {
+        "label": "Recorded regression tests passed",
+        "value": 121,
+        "total": 121,
+        "unit": "tests"
+      }
+    },
+    {
+      "id": "GBLR-002",
+      "project_id": "gblr",
+      "title": "Evidence-grounded AI architecture",
+      "claim": "The documented local RAG stack uses Ollama, qwen2.5, nomic-embed-text and ChromaDB. AI assessments reference supplied evidence and use deterministic validation with a REVIEW fallback.",
+      "source": "Google Business Lead Research README — Evidence and RAG Architecture; Controlled AI Reasoning; Deterministic Validation",
+      "source_type": "project documentation",
+      "status": "documented",
+      "tags": [
+        "ai",
+        "rag",
+        "evidence",
+        "hallucination",
+        "ollama",
+        "validation",
+        "guardrails",
+        "retrieval"
+      ]
+    },
+    {
+      "id": "GBLR-003",
+      "project_id": "gblr",
+      "title": "Docker execution",
+      "claim": "The README documents a Docker smoke test that produced one business lead and persisted CSV, XLSX and JSON exports through a host-mounted directory.",
+      "source": "Google Business Lead Research README — Docker",
+      "source_type": "project documentation",
+      "status": "documented",
+      "tags": [
+        "docker",
+        "deployment",
+        "export",
+        "cloud",
+        "reliability"
+      ]
+    },
+    {
+      "id": "GBLR-004",
+      "project_id": "gblr",
+      "title": "Azure execution and limitations",
+      "claim": "The README records a successful Azure Container Apps Job run in approximately 44 seconds. This validated the standalone research workflow, not the full local AI/RAG stack or persistent Azure storage.",
+      "source": "Google Business Lead Research README — Azure Deployment; AI / Cloud Scope",
+      "source_type": "project documentation",
+      "status": "documented",
+      "tags": [
+        "azure",
+        "cloud",
+        "deployment",
+        "limitations",
+        "rag"
+      ]
+    },
+    {
+      "id": "GBLR-005",
+      "project_id": "gblr",
+      "title": "Structured output and quality",
+      "claim": "The documented lead export has 21 fields, with separate AI assessment exports and deterministic lead-quality states of approved, review and rejected.",
+      "source": "Google Business Lead Research README — Structured Lead Output; Lead Quality Assessment",
+      "source_type": "project documentation",
+      "status": "documented",
+      "tags": [
+        "export",
+        "schema",
+        "quality",
+        "data",
+        "review",
+        "validation"
+      ],
+      "metric": {
+        "label": "Lead export schema fields",
+        "value": 21,
+        "unit": "fields"
+      }
+    },
+    {
+      "id": "LF-001",
+      "project_id": "leadflow",
+      "title": "Additional LeadFlow validation artifacts",
+      "claim": "Original run artifacts, RAG and job analyzer test reports, and public-safe screenshots still need review. Portfolio documentation is not an independent audit.",
+      "source": "Evidence collection checklist",
+      "source_type": "pending review",
+      "status": "pending",
+      "tags": [
+        "leadflow",
+        "validation"
+      ]
+    },
+    {
+      "id": "WTD-001",
+      "project_id": "techdetector",
+      "title": "Production version and adoption evidence",
+      "claim": "Exact production build, current user adoption, pricing and revenue figures require separate Apify Console evidence; the local Actor configuration version is not proof of the deployed build.",
+      "source": "Evidence collection checklist",
+      "source_type": "pending review",
+      "status": "pending",
+      "tags": [
+        "production",
+        "usage",
+        "statistics",
+        "version"
+      ]
+    },
+    {
+      "id": "LF-002",
+      "project_id": "leadflow",
+      "title": "Gemini qualification and decision guard",
+      "claim": "The LeadFlow portfolio documents a separate Gemini 2.5 Flash qualification stage with Pydantic response validation, source-text evidence matching, a 0.85 confidence threshold and deterministic manual-review rules. Text matching does not establish the factual correctness of an AI interpretation.",
+      "source": "LeadFlow-Portfolio README — AI Reliability and Validation; docs/Architecture.md — Evidence Validation and Deterministic Decision Guard",
+      "source_type": "project documentation",
+      "status": "documented",
+      "tags": [
+        "leadflow",
+        "gemini",
+        "ai",
+        "pydantic",
+        "confidence",
+        "evidence",
+        "validation",
+        "review"
+      ]
+    },
+    {
+      "id": "LF-003",
+      "project_id": "leadflow",
+      "title": "September 2026 CRM-AI integration",
+      "claim": "A documented September 2026 local run integrated 114 CRM records: 1 keep, 109 review and 4 exclude candidates. Only one record had completed Gemini qualification in the inspected AI dataset; this was not 114 completed Gemini classifications.",
+      "source": "LeadFlow-Portfolio README — Verified Execution Results; docs/Workflow.md — Verified Execution Results",
+      "source_type": "project documentation",
+      "status": "documented",
+      "tags": [
+        "leadflow",
+        "september",
+        "local",
+        "crm",
+        "gemini",
+        "classification",
+        "records"
+      ],
+      "metric": {
+        "label": "CRM records in September integration",
+        "value": 114,
+        "unit": "records"
+      }
+    },
+    {
+      "id": "LF-004",
+      "project_id": "leadflow",
+      "title": "Cloud execution and reconciliation",
+      "claim": "The Azure deployment documentation records a 41-second Container Apps Job run with 114 input records, 109 approved, 1 review and 4 excluded. All 114 split records reconciled with the input, matching the documented local Python and Docker baseline. AI integration was recorded as complete, not necessarily 114 independent live Gemini calls.",
+      "source": "LeadFlow-Portfolio docs/azure/Azure_Deployment.md — Cloud Execution QA",
+      "source_type": "project documentation",
+      "status": "documented",
+      "tags": [
+        "leadflow",
+        "azure",
+        "cloud",
+        "deployment",
+        "docker",
+        "crm",
+        "records",
+        "reconciliation"
+      ],
+      "metric": {
+        "label": "Reconciled cloud records",
+        "value": 114,
+        "total": 114,
+        "unit": "records"
+      }
+    },
+    {
+      "id": "LF-005",
+      "project_id": "leadflow",
+      "title": "Managed-identity deployment troubleshooting",
+      "claim": "The deployment documentation records a private image-pull issue: AcrPull had been assigned, but the registry-to-managed-identity binding was missing. Explicitly binding the registry to the system identity resolved the issue. Registry admin credentials were not enabled.",
+      "source": "LeadFlow-Portfolio docs/azure/Azure_Deployment.md — Secure Registry Authentication; Deployment Troubleshooting",
+      "source_type": "project documentation",
+      "status": "documented",
+      "tags": [
+        "leadflow",
+        "azure",
+        "registry",
+        "identity",
+        "security",
+        "troubleshooting",
+        "rbac"
+      ]
+    },
+    {
+      "id": "LF-006",
+      "project_id": "leadflow",
+      "title": "Persistence and operational reporting",
+      "claim": "The portfolio README documents PostgreSQL persistence with a validated 114-record dataset and Power BI operational and pipeline-audit dashboards. The underlying datasets and dashboard screenshots have not been independently inspected for this archive.",
+      "source": "LeadFlow-Portfolio README — Key Features; Repository Contents",
+      "source_type": "project documentation",
+      "status": "documented",
+      "tags": [
+        "leadflow",
+        "postgresql",
+        "power bi",
+        "dashboard",
+        "reporting",
+        "persistence"
+      ]
+    },
+    {
+      "id": "WTD-002",
+      "project_id": "techdetector",
+      "title": "Deterministic detection and confidence",
+      "claim": "The V2 README documents deterministic detection of public HTTP headers, HTML, scripts, metadata and technology signatures. Confidence scores are heuristic evidence indicators, not calibrated probabilities. External LLM services are not required.",
+      "source": "Website Technology Detector V2 README — How Detection Works; Technology Intelligence; introduction",
+      "source_type": "project documentation",
+      "status": "documented",
+      "tags": [
+        "detection",
+        "confidence",
+        "http",
+        "html",
+        "signatures",
+        "llm",
+        "evidence"
+      ]
+    },
+    {
+      "id": "WTD-003",
+      "project_id": "techdetector",
+      "title": "Change monitoring and competitor comparison",
+      "claim": "The V2 README documents optional comparison against caller-supplied previous scan records and comparison against the first URL in a batch. Observed changes do not prove actual installations or removals, and similarity measures technology overlap rather than business performance.",
+      "source": "Website Technology Detector V2 README — Advanced V2 Capabilities — Technology Change Monitoring; Competitor Comparison",
+      "source_type": "project documentation",
+      "status": "documented",
+      "tags": [
+        "monitoring",
+        "comparison",
+        "competitor",
+        "baseline",
+        "changes",
+        "limitations"
+      ]
+    },
+    {
+      "id": "WTD-004",
+      "project_id": "techdetector",
+      "title": "Business opportunities and technology-fit qualification",
+      "claim": "The V2 README documents optional evidence-based business opportunity hypotheses and technology-fit decisions of QUALIFIED, REVIEW and NOT_MATCHED using customer-defined requirements and exclusions. These do not establish purchasing intent; opportunities require independent business validation.",
+      "source": "Website Technology Detector V2 README — Advanced V2 Capabilities — Business Opportunity Detection; Automated Lead Qualification",
+      "source_type": "project documentation",
+      "status": "documented",
+      "tags": [
+        "qualification",
+        "opportunities",
+        "technology",
+        "criteria",
+        "review",
+        "intent"
+      ]
+    },
+    {
+      "id": "WTD-005",
+      "project_id": "techdetector",
+      "title": "Structured 24-field output and integrations",
+      "claim": "The V2 README declares a 24-field dataset schema, including optional advanced outputs and a retained CSV-compatible tech_stack field. It documents REST API and Apify MCP integration for Actor discovery and structured output. Individual fields may be absent depending on scan status and options.",
+      "source": "Website Technology Detector V2 README — Output Schema; API and MCP Integration; Reliability and Backward Compatibility",
+      "source_type": "project documentation",
+      "status": "documented",
+      "tags": [
+        "schema",
+        "fields",
+        "output",
+        "api",
+        "mcp",
+        "apify",
+        "integration"
+      ],
+      "metric": {
+        "label": "Declared output schema fields",
+        "value": 24,
+        "unit": "fields"
+      }
+    },
+    {
+      "id": "WTD-006",
+      "project_id": "techdetector",
+      "title": "Backward-compatible release validation",
+      "claim": "The V2 README records targeted local regression and integrated workflow testing, cloud dataset validation, production execution and public MCP discovery verification. Existing basic inputs and the Actor identity were retained, with advanced functionality optional. Exact test counts and the deployed build number are not established here.",
+      "source": "Website Technology Detector V2 README — Reliability and Backward Compatibility",
+      "source_type": "project documentation",
+      "status": "documented",
+      "tags": [
+        "regression",
+        "tests",
+        "cloud",
+        "production",
+        "mcp",
+        "compatibility"
+      ]
+    }
+  ],
+  "milestones": [
+    {
+      "id": "M-001",
+      "project_id": "gblr",
+      "period": "2026",
+      "title": "From discovery to auditable research",
+      "detail": "Documented evidence retrieval, structured exports and deployment validation.",
+      "evidence_ids": [
+        "GBLR-001",
+        "GBLR-002",
+        "GBLR-003",
+        "GBLR-004",
+        "GBLR-005"
+      ]
+    },
+    {
+      "id": "M-LF-001",
+      "project_id": "leadflow",
+      "period": "2026-09",
+      "title": "Separating AI qualification from CRM approval",
+      "detail": "A September integration showed why missing AI results must remain under review instead of being treated as approved.",
+      "evidence_ids": [
+        "LF-002",
+        "LF-003"
+      ]
+    },
+    {
+      "id": "M-LF-002",
+      "project_id": "leadflow",
+      "period": "2026",
+      "title": "Reproducible cloud execution",
+      "detail": "Documented Docker and Azure batch execution, managed-identity troubleshooting and application-level reconciliation. Exact deployment date not established in the supplied documentation.",
+      "evidence_ids": [
+        "LF-004",
+        "LF-005",
+        "LF-006"
+      ]
+    },
+    {
+      "id": "M-WTD-001",
+      "project_id": "techdetector",
+      "period": "2026",
+      "title": "From technology detection to structured intelligence",
+      "detail": "Documented V2 development adds optional comparisons, change monitoring and technology-fit decisions while preserving the basic detection interface. Exact release date is not established in the supplied README.",
+      "evidence_ids": [
+        "WTD-002",
+        "WTD-003",
+        "WTD-004",
+        "WTD-005",
+        "WTD-006"
+      ]
+    }
+  ],
+  "goals": [
+    {
+      "title": "Turn engineering evidence into client trust",
+      "detail": "Pursue a paying international automation project and demonstrate reliability through reproducible evidence.",
+      "status": "proposed"
+    },
+    {
+      "title": "Build systems that reduce manual work",
+      "detail": "Focus on clear requirements, validation, safe automation and maintainable delivery.",
+      "status": "proposed"
+    }
+  ]
+}
