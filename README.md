@@ -70,3 +70,9 @@ The planned public demo uses Streamlit Community Cloud with `app.py` and `requir
 ChatGPT assisted with architecture, implementation, documentation and testing guidance. The author supplied project documentation and executed local validation. Gemini provides optional runtime evidence selection. Project claims and limitations are curated rather than generated as factual prose.
 
 Official references: https://ai.google.dev/gemini-api/docs ; https://docs.streamlit.io/deploy/streamlit-community-cloud ; https://dev.to/challenges/new-year-2026-12-30
+
+## Copyright and permitted use
+
+Copyright © 2026 Leoncio U. Coronado Jr. — LeoCor. All rights reserved, to the extent of rights held by the copyright owner.
+
+Public visibility is not an open-source license. See [COPYRIGHT.md](COPYRIGHT.md) for permitted use, applicable exceptions and third-party rights.
